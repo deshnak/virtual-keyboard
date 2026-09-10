@@ -1,0 +1,4 @@
+mediapipe>=0.10,<1.0  # 1.0.x crashes in Metal init on macOS
+opencv-python>=4.9
+pynput>=1.7
+pytest>=8.0

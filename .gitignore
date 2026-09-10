@@ -8,3 +8,4 @@ env/
 *.iml
 .DS_Store
 *.pyc
+hand_landmarker.task

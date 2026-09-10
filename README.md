@@ -16,8 +16,8 @@ pinching your thumb and index finger together to press it.
   the hand moves toward or away from the camera. A small state machine
   turns that noisy per-frame value into clean press events: separate
   on/off thresholds (hysteresis) so the state can't flicker at the
-  boundary, a two-frame confirmation before a press fires, and a cooldown
-  so one pinch can't register twice.
+  boundary, a three-frame confirmation before a press fires, and a
+  cooldown so one pinch can't register twice.
 - `main.py` ties it together: hover highlighting, a text buffer at the
   bottom of the screen, and an FPS counter. With `--type` it also sends
   real key presses to the OS through pynput.
@@ -56,6 +56,9 @@ detection, rendering) and reports mean/median/p5. The accuracy benchmark
 alternates between prompting for a pinch and an open hand (40 trials by
 default) and scores the detector's output against the prompt for each
 trial.
+
+Results on an M4 Pro MacBook Pro with the built-in webcam: 29.9 fps
+median (28.8 mean) for the full pipeline.
 
 ## Tests
 

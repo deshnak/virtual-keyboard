@@ -30,7 +30,7 @@ class PinchDetector:
     press fires, and a cooldown keeps one pinch from registering twice.
     """
 
-    def __init__(self, on_ratio=0.30, off_ratio=0.45, min_frames=2, cooldown=8):
+    def __init__(self, on_ratio=0.26, off_ratio=0.42, min_frames=3, cooldown=8):
         self.on_ratio = on_ratio
         self.off_ratio = off_ratio
         self.min_frames = min_frames
